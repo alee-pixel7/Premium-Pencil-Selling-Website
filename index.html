@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noir Pencil Co. | Premium Stationery</title>
+    <meta name="description" content="Luxury stationery and premium pencils crafted for modern creators." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader">
+      <div class="loader-ring"></div>
+    </div>
+
+    <header class="site-header">
+      <nav class="container nav-bar">
+        <a href="index.html" class="brand">Noir Pencil Co.</a>
+        <div class="nav-links">
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <a href="login.html" class="btn btn-ghost">Login</a>
+          <a href="signup.html" class="btn btn-primary">Sign Up</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Crafted for the modern maker</p>
+            <h1>Luxury pencils that turn every stroke into art.</h1>
+            <p class="hero-text">Elevate your writing ritual with hand-finished graphite, sculpted forms, and premium stationery designed to feel timeless.</p>
+            <div class="hero-actions">
+              <a href="#products" class="btn btn-primary">Shop Collection</a>
+              <a href="#order-flow" class="btn btn-ghost">Explore Cart Flow</a>
+            </div>
+            <div class="hero-badges">
+              <span>Limited Editions</span>
+              <span>Eco-Luxury Materials</span>
+              <span>Fast Delivery</span>
+            </div>
+          </div>
+          <div class="hero-visual reveal">
+            <div class="pencil-scene">
+              <div class="pencil-base"></div>
+              <div class="pencil-body"></div>
+              <div class="pencil-tip"></div>
+              <div class="pencil-shadow"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="reveal">
+            <p class="eyebrow">Our story</p>
+            <h2>Where precision meets elegance.</h2>
+            <p>We design stationery that balances bold craftsmanship with minimalist sophistication. Every collection is a study in texture, warmth, and timeless utility.</p>
+          </div>
+          <div class="about-card reveal">
+            <p>“The finest tools don’t just perform — they inspire.”</p>
+            <div class="about-metrics">
+              <div><strong>15k+</strong><span>Creators served</span></div>
+              <div><strong>4.9/5</strong><span>Customer rating</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Featured collection</p>
+            <h2>Premium pencils for every purpose.</h2>
+          </div>
+          <div class="product-grid">
+            <article class="product-card reveal">
+              <img class="product-image" src="assets/velvet-graphite.webp" alt="Velvet Graphite premium pencil" />
+              <h3>Velvet Graphite</h3>
+              <p>Rich matte finish, ultra-smooth application, crafted for expressive writing.</p>
+              <div class="product-meta">
+                <span>$34</span>
+                <button class="btn btn-primary small">Add to Cart</button>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <img class="product-image" src="assets/golden-oak.avif" alt="Golden Oak premium pencil" />
+              <h3>Golden Oak</h3>
+              <p>Warm wood grain body with a luxurious gold ferrule and precision tip.</p>
+              <div class="product-meta">
+                <span>$41</span>
+                <button class="btn btn-primary small">Order Now</button>
+              </div>
+            </article>
+            <article class="product-card reveal">
+              <img class="product-image" src="assets/midnight-edition.webp" alt="Midnight Edition premium pencil" />
+              <h3>Midnight Edition</h3>
+              <p>Bold tonal design with dramatic contrast and a refined, modern feel.</p>
+              <div class="product-meta">
+                <span>$49</span>
+                <button class="btn btn-primary small">Order Now</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="order-flow" class="section">
+        <div class="container order-grid">
+          <div class="order-card reveal">
+            <p class="eyebrow">Frontend checkout flow</p>
+            <h2>Build your premium bundle.</h2>
+            <div class="qty-row">
+              <label>Velvet Graphite</label>
+              <div class="qty-control">
+                <button class="qty-btn" data-action="minus">−</button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn" data-action="plus">+</button>
+              </div>
+            </div>
+            <div class="order-summary">
+              <div><span>Subtotal</span><strong id="subtotal">$34</strong></div>
+              <div><span>Shipping</span><strong>$8</strong></div>
+              <div><span>Total</span><strong id="total">$42</strong></div>
+            </div>
+            <button class="btn btn-primary">Proceed to Checkout</button>
+          </div>
+          <div class="order-card reveal accent-card">
+            <h3>Why collectors love it</h3>
+            <ul>
+              <li>Precision-balanced weight</li>
+              <li>Premium packaging</li>
+              <li>Gift-ready finish</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <p class="eyebrow">Visit us</p>
+            <h2>Let’s create something exceptional.</h2>
+            <p>Reach out for wholesale, gifting, or custom stationery collaborations.</p>
+            <ul class="contact-list">
+              <li>📍 18 Mercer Street, New York, NY</li>
+              <li>📞 +1 (212) 555-0148</li>
+              <li>✉️ hello@noirpencilco.com</li>
+            </ul>
+          </div>
+          <div class="contact-card reveal">
+            <iframe title="Studio location" src="https://www.google.com/maps?q=New%20York%20City&z=13&output=embed" loading="lazy"></iframe>
+          </div>
+          <form class="contact-form reveal">
+            <input type="text" placeholder="Your name" />
+            <input type="email" placeholder="Email address" />
+            <textarea rows="4" placeholder="Tell us about your project"></textarea>
+            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Noir Pencil Co.</h3>
+          <p>Premium stationery reimagined for modern creators.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#products">Shop</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Behance</a>
+          <a href="#">Pinterest</a>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Email address" />
+            <button class="btn btn-primary small">Join</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
